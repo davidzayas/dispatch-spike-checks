@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "checks": [
+    { "name": "syntax", "command": "bash -n greet.sh && bash -n test.sh", "kind": "light" },
+    { "name": "test", "command": "bash test.sh", "kind": "full" }
+  ]
+}
